@@ -1,6 +1,89 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro",
+      "title": "Como o navegador renderiza uma pagina: do HTML ao primeiro pixel",
+      "title_en": null,
+      "date": "2026-11-29",
+      "category": "curiosidade",
+      "tags": [
+        "evergreen",
+        "fundamentos",
+        "seo"
+      ],
+      "excerpt": "Do HTML ao primeiro pixel: como a renderização afeta o benchmarking gemma e2b with long contexts",
+      "excerpt_en": null,
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "web design",
+        "creator": "vanmarciano",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/web-design-laptop-html-design-2038872/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "tech",
+        "source": "Pixabay",
+        "query": "web design",
+        "review_candidates": []
+      },
+      "description": "intenção de busca no titulo, FAQ no fim, internal links, fontes primarias",
+      "keywords": [
+        "evergreen",
+        "fundamentos",
+        "seo",
+        "benchmarking gemma e2b with long contexts"
+      ],
+      "target_keyword": "benchmarking gemma e2b with long contexts",
+      "search_intent": "informational",
+      "seo_focus": "intenção de busca no titulo, FAQ no fim, internal links, fontes primarias",
+      "weekly_slot": "evergreen-seo",
+      "source_url": "",
+      "origin": "plan-fallback",
+      "lang": "pt",
+      "translation_slug": "2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro-en"
+    },
+    {
+      "slug": "2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro-en",
+      "title": "How the Browser Renders a Page: From HTML to First Pixel",
+      "title_en": "How the Browser Renders a Page: From HTML to First Pixel",
+      "date": "2026-11-29",
+      "category": "curiosidade",
+      "tags": [
+        "evergreen",
+        "fundamentos",
+        "seo"
+      ],
+      "excerpt": "From HTML to the first pixel: how rendering affects gemma e2b benchmarking with long contexts",
+      "excerpt_en": "From HTML to the first pixel: how rendering affects gemma e2b benchmarking with long contexts",
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "web design",
+        "creator": "vanmarciano",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/web-design-laptop-html-design-2038872/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "tech",
+        "source": "Pixabay",
+        "query": "web design",
+        "review_candidates": []
+      },
+      "lang": "en",
+      "translation_of": "2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro"
+    },
+    {
       "slug": "2026-11-27-multiagentes-de-ia-vale-a-pena-ou-e-hype",
       "title": "Multiagentes de IA: vale a pena ou é hype?",
       "title_en": null,
