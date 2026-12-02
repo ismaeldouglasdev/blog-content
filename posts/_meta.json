@@ -11,7 +11,7 @@
         "fundamentos",
         "seo"
       ],
-      "excerpt": "Do HTML ao primeiro pixel: como a renderização afeta o benchmarking gemma e2b with long contexts",
+      "excerpt": "Do HTML ao primeiro pixel: o caminho crítico de renderização, as camadas do navegador e o que realmente vale otimizar em performance web.",
       "excerpt_en": null,
       "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro.jpg",
       "cover_credit": {
@@ -32,16 +32,17 @@
         "query": "web design",
         "review_candidates": []
       },
-      "description": "intenção de busca no titulo, FAQ no fim, internal links, fontes primarias",
+      "description": "Entenda como o navegador transforma HTML e CSS em pixels: DOM, CSSOM, render tree, layout, paint e composite, e como otimizar cada etapa.",
       "keywords": [
-        "evergreen",
-        "fundamentos",
-        "seo",
-        "benchmarking gemma e2b with long contexts"
+        "navegador",
+        "performance",
+        "renderizacao",
+        "web-vitals",
+        "otimizacao"
       ],
-      "target_keyword": "benchmarking gemma e2b with long contexts",
+      "target_keyword": "como o navegador renderiza uma pagina",
       "search_intent": "informational",
-      "seo_focus": "intenção de busca no titulo, FAQ no fim, internal links, fontes primarias",
+      "seo_focus": "resposta direta no inicio, secoes por etapa do pipeline, FAQ no fim, fontes primarias",
       "weekly_slot": "evergreen-seo",
       "source_url": "",
       "origin": "plan-fallback",
@@ -59,8 +60,8 @@
         "fundamentos",
         "seo"
       ],
-      "excerpt": "From HTML to the first pixel: how rendering affects gemma e2b benchmarking with long contexts",
-      "excerpt_en": "From HTML to the first pixel: how rendering affects gemma e2b benchmarking with long contexts",
+      "excerpt": "From HTML to the first pixel: the browser's critical rendering path, render layers, and what is actually worth optimizing.",
+      "excerpt_en": "From HTML to the first pixel: the browser's critical rendering path, render layers, and what is actually worth optimizing.",
       "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro.jpg",
       "cover_credit": {
         "license": "Pixabay Content License",
