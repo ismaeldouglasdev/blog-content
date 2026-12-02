@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora",
+      "title": "NSA e criptografia pós-quântica: por que agora?",
+      "title_en": null,
+      "date": "2026-12-02",
+      "category": "geek",
+      "tags": [
+        "NSA",
+        "criptografia pós-quântica",
+        "computação quântica",
+        "cibersegurança"
+      ],
+      "excerpt": "Você já enviou dados sensíveis acreditando que a criptografia atual blindaria suas informações para sempre? A sensação de segurança ao ver o cadeado verde no navegador ou ao",
+      "excerpt_en": null,
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora.jpg",
+      "cover_credit": null,
+      "cover_meta": {
+        "strategy": "fallback",
+        "review_status": "auto_fallback",
+        "relevance_score": null,
+        "motif": "tech",
+        "source": null,
+        "query": "NSA",
+        "review_candidates": []
+      },
+      "description": "Entenda o alerta da NSA sobre criptografia pós-quântica, o risco dos computadores quânticos e como a transição pode proteger dados hoje.",
+      "keywords": [
+        "NSA",
+        "criptografia pós-quântica",
+        "computação quântica",
+        "cibersegurança",
+        "nsa criptografia pos quantica por que agora"
+      ],
+      "target_keyword": "nsa criptografia pos quantica por que agora",
+      "search_intent": "informational",
+      "seo_focus": "entidade cultural no titulo, contexto em perguntas frequentes, fontes oficiais",
+      "weekly_slot": "geek",
+      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "origin": "trend",
+      "lang": "pt",
+      "translation_slug": "2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora-en"
+    },
+    {
+      "slug": "2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora-en",
+      "title": "NSA and Post-Quantum Cryptography: Why Now?",
+      "title_en": "NSA and Post-Quantum Cryptography: Why Now?",
+      "date": "2026-12-02",
+      "category": "geek",
+      "tags": [
+        "NSA",
+        "criptografia pós-quântica",
+        "computação quântica",
+        "cibersegurança"
+      ],
+      "excerpt": "You have sent sensitive data believing that todays encryption would shield your information forever. The sense of security when you see the green padlock in your browser or",
+      "excerpt_en": "You have sent sensitive data believing that todays encryption would shield your information forever. The sense of security when you see the green padlock in your browser or",
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora.jpg",
+      "cover_credit": null,
+      "cover_meta": {
+        "strategy": "fallback",
+        "review_status": "auto_fallback",
+        "relevance_score": null,
+        "motif": "tech",
+        "source": null,
+        "query": "NSA",
+        "review_candidates": []
+      },
+      "lang": "en",
+      "translation_of": "2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora"
+    },
+    {
       "slug": "2026-11-29-como-o-navegador-renderiza-uma-pagina-do-html-ao-primeiro",
       "title": "Como o navegador renderiza uma pagina: do HTML ao primeiro pixel",
       "title_en": null,
