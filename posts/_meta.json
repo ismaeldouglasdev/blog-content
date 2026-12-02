@@ -125,9 +125,9 @@
         "multiagentes",
         "arquitetura de software",
         "hype tecnológico",
-        "got two agents talking then found out they weren hearing each other"
+        "multiagentes ia vale a pena hype"
       ],
-      "target_keyword": "got two agents talking then found out they weren hearing each other",
+      "target_keyword": "multiagentes ia vale a pena hype",
       "search_intent": "commercial-investigation",
       "seo_focus": "comparativo explicito, pros e contras, pergunta respondida no primeiro paragrafo",
       "weekly_slot": "tech-em-alta",
@@ -267,7 +267,8 @@
         "editores"
       ],
       "excerpt": "Seu editor sabe o que você digita antes de você salvar. Entenda o que sai da sua máquina, o que dizem as políticas e como auditar cada conexão.",
-      "translation_slug": "2026-11-16-por-que-telemetria-em-ferramentas-de-ia-e-editores-e-um-en"
+      "translation_slug": "2026-11-16-por-que-telemetria-em-ferramentas-de-ia-e-editores-e-um-en",
+      "lang": "pt"
     },
     {
       "slug": "2026-11-16-por-que-telemetria-em-ferramentas-de-ia-e-editores-e-um-en",
@@ -433,7 +434,7 @@
         "query": "rate limiting api trafego",
         "review_candidates": []
       },
-      "lang": "pt",
+      "lang": "en",
       "translation_slug": "2026-11-14-rate-limiting-em-apis-token-bucket-e-janela-deslizante-en",
       "title_en": "API rate limiting: token bucket, sliding window, and where to apply the limit",
       "excerpt_en": "A traffic spike doesn't have to take your service down. Learn how to choose between token bucket and sliding window, where to apply the limit, and how to answer with 429 and Retry-After."
