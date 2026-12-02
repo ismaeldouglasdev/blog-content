@@ -3,7 +3,7 @@ title: "NSA e criptografia pós-quântica: por que agora?"
 date: "2026-12-02"
 category: "geek"
 tags: ["NSA", "criptografia pós-quântica", "computação quântica", "cibersegurança"]
-excerpt: "Você já enviou dados sensíveis acreditando que a criptografia atual blindaria suas informações para sempre? A sensação de segurança ao ver o cadeado verde no navegador ou ao"
+excerpt: "Você já enviou dados sensíveis acreditando que a criptografia atual blindaria suas informações para sempre? A sensação de segurança ao ver o cadeado verde no navegador ou ao."
 cover: "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora.jpg"
 description: "Entenda o alerta da NSA sobre criptografia pós-quântica, o risco dos computadores quânticos e como a transição pode proteger dados hoje."
 keywords: ["NSA", "criptografia pós-quântica", "computação quântica", "cibersegurança", "nsa criptografia pos quantica por que agora"]
