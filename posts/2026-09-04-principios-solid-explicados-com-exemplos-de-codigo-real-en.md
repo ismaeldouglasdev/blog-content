@@ -16,7 +16,7 @@ Imagine a customer requests an integration that synchronizes inventory with a ma
 
 Here I explain how the five SOLID principles can keep code from evolving into an uncontrollable monolith. Each principle comes with an example in one of the two languages I use daily: TypeScript in the synchronization service and Python in the channel engine. At the end I bring the two together in a real case, and I also write about **when it is not worth it** to apply any of this.
 
-> This is the long post in the series. If you want the condensed version, with the same principles on a single page, see [Clean architecture in TypeScript: SOLID principles applied](https://blog.ismaeltech.com/2026-09-21-arquitetura-limpa-em-typescript-principios-solid-aplicados/). There the focus is folder structure and short classes; here it is dependency, contract, and what to do when the third channel shows up.
+> This is the long post in the series. If you want the condensed version, with the same principles on a single page, see [Clean architecture in TypeScript: SOLID principles applied](https://blog.ismaeltech.com/2026-09-30-arquitetura-limpa-em-typescript-principios-solid-aplicados/). There the focus is folder structure and short classes; here it is dependency, contract, and what to do when the third channel shows up.
 
 ---
 

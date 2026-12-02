@@ -15,7 +15,7 @@ Imagine que um cliente solicita uma integração que sincroniza estoque com um m
 
 Aqui eu explico como os cinco princípios SOLID podem impedir que um código evolua para um monólito incontrolável. Cada princípio vem acompanhado de um exemplo em uma das duas linguagens que eu uso no dia a dia: TypeScript no serviço de sincronização e Python no motor de canais. No final eu junto os dois em um caso real, e também escrevo sobre **quando não vale a pena** aplicar nada disso.
 
-> Este é o post longo da série. Se você quer a versão condensada, com os mesmos princípios em uma página, veja [Arquitetura limpa em TypeScript: princípios SOLID aplicados](https://blog.ismaeltech.com/2026-09-21-arquitetura-limpa-em-typescript-principios-solid-aplicados/). Lá o foco é estrutura de pastas e classes curtas; aqui é dependência, contrato e o que fazer quando o terceiro canal aparece.
+> Este é o post longo da série. Se você quer a versão condensada, com os mesmos princípios em uma página, veja [Arquitetura limpa em TypeScript: princípios SOLID aplicados](https://blog.ismaeltech.com/2026-09-30-arquitetura-limpa-em-typescript-principios-solid-aplicados/). Lá o foco é estrutura de pastas e classes curtas; aqui é dependência, contrato e o que fazer quando o terceiro canal aparece.
 
 ---
 

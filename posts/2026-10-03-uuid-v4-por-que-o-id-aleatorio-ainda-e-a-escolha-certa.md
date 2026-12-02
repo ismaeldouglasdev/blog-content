@@ -166,3 +166,9 @@ UUID é o padrão da indústria porque resolve o problema certo: dispensa
 coordenação. O preço é o índice, e o preço cai se você escolher **v7** em vez de
 `v4`. Fora do caso distribuído, ele é complexidade que você comprou sem
 precisar.
+
+## Fontes
+
+- [RFC 9562: Universally Unique IDentifiers (UUIDs)](https://www.rfc-editor.org/rfc/rfc9562.html)
+- [MDN: Crypto.randomUUID()](https://developer.mozilla.org/en-US/docs/Web/API/Crypto/randomUUID)
+- [Node.js: crypto.randomUUID()](https://nodejs.org/api/crypto.html)

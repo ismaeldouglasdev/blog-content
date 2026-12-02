@@ -106,4 +106,4 @@ Para o caminho crítico especificamente, vale acompanhar as métricas de Web Vit
 - [web.dev: Web Vitals](https://web.dev/articles/vitals)
 - [Chrome DevTools: Performance panel](https://developer.chrome.com/docs/devtools/performance/)
 - [MDN: CSS performance optimization](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/CSS)
-- [HTML Living Standard, parsing](https://html.spec.whatwg.org/multipage/parsing.html Jerry)
+- [HTML Living Standard, parsing](https://html.spec.whatwg.org/multipage/parsing.html)

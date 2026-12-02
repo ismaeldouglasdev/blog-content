@@ -77,6 +77,14 @@ Um cenário comum é uma chamada que retorna um usuário ou uma lista de usuári
 Pense numa função que busca usuários. Ela pode falhar (retorna um objeto de erro) ou ter sucesso (retorna um array). Ao tipar isso corretamente, o desenvolvedor que consome essa API sabe que, se a resposta não for um erro, ele poderá iterar sobre a lista sem verificar se é null ou undefined.
 
 Este padrão é fundamental para APIs robustas. Ele elimina a necessidade de blocos `try/catch` excessivos para validação de dados e garante que os dados vindos da rede estejam estruturados conforme o contrato. Em sistemas comerciais, essa precisão evita perdas financeiras ou falhas na interface.
+
+## Fontes
+
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+- [Handbook: Everyday Types](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
+- [Handbook: Generics](https://www.typescriptlang.org/docs/handbook/2/generics.html)
+- [Handbook: Utility Types](https://www.typescriptlang.org/docs/handbook/utility-types.html)
+
 ## Crédito da imagem de capa
 - **Imagem:** [Programming code.jpg](https://commons.wikimedia.org/wiki/File%3AProgramming_code.jpg)
 - **Autor(a):** Martin Vorel

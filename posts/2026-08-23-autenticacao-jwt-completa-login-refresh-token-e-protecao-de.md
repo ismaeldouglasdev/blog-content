@@ -343,6 +343,14 @@ Um access token de 24 horas aumenta o risco de uso indevido. Mantenha o access t
 ### 5. Armazenar Segredos em Código-Fonte
 
 Mantenha `JWT_SECRET` e `JWT_REFRESH_SECRET` fora do código-fonte, em variáveis de ambiente.
+
+## Fontes
+
+- [RFC 7519: JSON Web Token (JWT)](https://www.rfc-editor.org/rfc/rfc7519.html)
+- [RFC 8725: JSON Web Token Best Current Practices](https://www.rfc-editor.org/rfc/rfc8725.html)
+- [jwt.io: Introduction to JSON Web Tokens](https://jwt.io/introduction)
+- [OWASP Cheat Sheet: JSON Web Token](https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_for_Java_Cheat_Sheet.html)
+
 ## Crédito da imagem de capa
 - **Imagem:** [DOM Security Lock and Key.JPG](https://commons.wikimedia.org/wiki/File%3ADOM_Security_Lock_and_Key.JPG)
 - **Autor(a):** ItalianLocksmith

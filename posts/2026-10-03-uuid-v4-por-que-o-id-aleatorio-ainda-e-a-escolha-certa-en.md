@@ -163,5 +163,11 @@ generator](/ferramentas/uuid) does it without making you think about any of this
 
 UUID is the industry default because it solves the right problem: it removes the
 need for coordination. The price is the index, and the price drops if you pick
-**v7** over `v4**. Outside the distributed case, it's complexity you bought
+**v7** over `v4`. Outside the distributed case, it's complexity you bought
 without needing it.
+
+## Sources
+
+- [RFC 9562: Universally Unique IDentifiers (UUIDs)](https://www.rfc-editor.org/rfc/rfc9562.html)
+- [MDN: Crypto.randomUUID()](https://developer.mozilla.org/en-US/docs/Web/API/Crypto/randomUUID)
+- [Node.js: crypto.randomUUID()](https://nodejs.org/api/crypto.html)
