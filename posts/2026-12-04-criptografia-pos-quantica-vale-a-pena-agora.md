@@ -3,7 +3,7 @@ title: "Criptografia pós-quântica: vale a pena agora?"
 date: "2026-12-04"
 category: "article"
 tags: ["criptografia pós-quântica", "cibersegurança", "NSA", "decisão técnica"]
-excerpt: "Se sua empresa ainda usa RSA-2048 para proteger dados críticos, a pergunta que surge agora é: criptografia pos quantica vale a pena agora? Essa questão não é apenas teórica"
+excerpt: "Se sua empresa ainda usa RSA-2048 para proteger dados críticos, a pergunta que surge agora é: criptografia pos quantica vale a pena agora? Essa questão não é apenas teórica."
 cover: "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-04-criptografia-pos-quantica-vale-a-pena-agora.jpg"
 description: "Entenda o alerta da NSA sobre criptografia pós-quântica, seus benefícios, custos e o que empresas devem fazer agora."
 keywords: ["criptografia pós-quântica", "cibersegurança", "NSA", "decisão técnica", "criptografia pos quantica vale pena agora"]
