@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "2026-12-04-criptografia-pos-quantica-vale-a-pena-agora",
+      "title": "Criptografia pós-quântica: vale a pena agora?",
+      "title_en": null,
+      "date": "2026-12-04",
+      "category": "article",
+      "tags": [
+        "criptografia pós-quântica",
+        "cibersegurança",
+        "NSA",
+        "decisão técnica"
+      ],
+      "excerpt": "Se sua empresa ainda usa RSA-2048 para proteger dados críticos, a pergunta que surge agora é: criptografia pos quantica vale a pena agora? Essa questão não é apenas teórica",
+      "excerpt_en": null,
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-04-criptografia-pos-quantica-vale-a-pena-agora.jpg",
+      "cover_credit": null,
+      "cover_meta": {
+        "strategy": "fallback",
+        "review_status": "auto_fallback",
+        "relevance_score": null,
+        "motif": "tech",
+        "source": null,
+        "query": "NSA",
+        "review_candidates": []
+      },
+      "description": "Entenda o alerta da NSA sobre criptografia pós-quântica, seus benefícios, custos e o que empresas devem fazer agora.",
+      "keywords": [
+        "criptografia pós-quântica",
+        "cibersegurança",
+        "NSA",
+        "decisão técnica",
+        "criptografia pos quantica vale pena agora"
+      ],
+      "target_keyword": "criptografia pos quantica vale pena agora",
+      "search_intent": "commercial-investigation",
+      "seo_focus": "comparativo explicito, pros e contras, pergunta respondida no primeiro paragrafo",
+      "weekly_slot": "tech-em-alta",
+      "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "origin": "trend",
+      "lang": "pt",
+      "translation_slug": "2026-12-04-criptografia-pos-quantica-vale-a-pena-agora-en"
+    },
+    {
+      "slug": "2026-12-04-criptografia-pos-quantica-vale-a-pena-agora-en",
+      "title": "Post-quantum cryptography: is it worth it now?",
+      "title_en": "Post-quantum cryptography: is it worth it now?",
+      "date": "2026-12-04",
+      "category": "article",
+      "tags": [
+        "criptografia pós-quântica",
+        "cibersegurança",
+        "NSA",
+        "decisão técnica"
+      ],
+      "excerpt": "If your company still uses RSA-2048 to protect critical data, the question that arises now is: is post-quantum cryptography worth it now? This question is not merely",
+      "excerpt_en": "If your company still uses RSA-2048 to protect critical data, the question that arises now is: is post-quantum cryptography worth it now? This question is not merely",
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-04-criptografia-pos-quantica-vale-a-pena-agora.jpg",
+      "cover_credit": null,
+      "cover_meta": {
+        "strategy": "fallback",
+        "review_status": "auto_fallback",
+        "relevance_score": null,
+        "motif": "tech",
+        "source": null,
+        "query": "NSA",
+        "review_candidates": []
+      },
+      "lang": "en",
+      "translation_of": "2026-12-04-criptografia-pos-quantica-vale-a-pena-agora"
+    },
+    {
       "slug": "2026-12-02-nsa-e-criptografia-pos-quantica-por-que-agora",
       "title": "NSA e criptografia pós-quântica: por que agora?",
       "title_en": null,
