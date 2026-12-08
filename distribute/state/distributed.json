@@ -511,6 +511,14 @@
         "bsky": "at://did:plc:74ivfslnrt6us3aahhfx6n4g/app.bsky.feed.post/3n3ttxbscon2h",
         "telegram": "94"
       }
+    },
+    "2026-12-08-como-estruturar-testes-automaticos-em-um-projeto-que-cresce": {
+      "url": "https://blog.ismaeltech.com/2026-12-08-como-estruturar-testes-automaticos-em-um-projeto-que-cresce",
+      "posted_at": "2026-12-08T14:10:26.478821+00:00",
+      "platforms": {
+        "bsky": "at://did:plc:74ivfslnrt6us3aahhfx6n4g/app.bsky.feed.post/3n45zn53tko26",
+        "telegram": "96"
+      }
     }
   }
 }
