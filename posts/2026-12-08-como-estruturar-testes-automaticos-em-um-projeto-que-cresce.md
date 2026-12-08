@@ -3,7 +3,7 @@ title: "Como estruturar testes automaticos em um projeto que cresce"
 date: "2026-12-08"
 category: "tutorial"
 tags: ["tutorial", "desenvolvimento", "boas-praticas"]
-excerpt: "Como estruturar testes automaticos projeto que cresce"
+excerpt: "Como estruturar testes automaticos projeto que cresce."
 cover: "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-08-como-estruturar-testes-automaticos-em-um-projeto-que-cresce.jpg"
 description: "Como estruturar testes automaticos projeto que cresce"
 keywords: ["tutorial", "desenvolvimento", "boas-praticas", "como estruturar testes automaticos projeto que cresce"]
