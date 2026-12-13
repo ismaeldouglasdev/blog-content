@@ -3,7 +3,7 @@ title: "Testes que não acessam o SQLite: guia completo"
 date: "2026-12-13"
 category: "curiosidade"
 tags: ["testes de software", "SQLite", "depuração", "qualidade de código"]
-excerpt: "Seu teste passou verde, você deu deploy, e o bug que o teste deveria ter pego apareceu em produção. Pior: quando você investiga, descobre que o teste nem chegou perto do"
+excerpt: "Seu teste passou verde, você deu deploy, e o bug que o teste deveria ter pego apareceu em produção. Pior: quando você investiga, descobre que o teste nem chegou perto do."
 cover: "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo.jpg"
 description: "Entenda por que testes podem passar sem tocar no SQLite e como verificar conexões, fixtures, mocks e consultas para encontrar o problema."
 keywords: ["testes de software", "SQLite", "depuração", "qualidade de código", "testes que nao acessam sqlite guia completo"]

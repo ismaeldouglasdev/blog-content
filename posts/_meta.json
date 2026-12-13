@@ -12,7 +12,7 @@
         "depuração",
         "qualidade de código"
       ],
-      "excerpt": "Seu teste passou verde, você deu deploy, e o bug que o teste deveria ter pego apareceu em produção. Pior: quando você investiga, descobre que o teste nem chegou perto do",
+      "excerpt": "Seu teste passou verde, você deu deploy, e o bug que o teste deveria ter pego apareceu em produção. Pior: quando você investiga, descobre que o teste nem chegou perto do.",
       "excerpt_en": null,
       "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo.jpg",
       "cover_credit": {
@@ -62,7 +62,7 @@
         "depuração",
         "qualidade de código"
       ],
-      "excerpt": "Your test passed green, you deployed, and the bug the test was supposed to catch showed up in production. Worse: when you investigate, you find out the test never even got",
+      "excerpt": "Your test passed green, you deployed, and the bug the test was supposed to catch showed up in production. Worse: when you investigate, you find out the test never even got.",
       "excerpt_en": "Your test passed green, you deployed, and the bug the test was supposed to catch showed up in production. Worse: when you investigate, you find out the test never even got",
       "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo.jpg",
       "cover_credit": {
