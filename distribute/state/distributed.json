@@ -519,6 +519,14 @@
         "bsky": "at://did:plc:74ivfslnrt6us3aahhfx6n4g/app.bsky.feed.post/3n45zn53tko26",
         "telegram": "96"
       }
+    },
+    "2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo": {
+      "url": "https://blog.ismaeltech.com/2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo",
+      "posted_at": "2026-12-13T21:09:03.735461+00:00",
+      "platforms": {
+        "bsky": "at://did:plc:74ivfslnrt6us3aahhfx6n4g/app.bsky.feed.post/3n4ldebrxrl2f",
+        "telegram": "97"
+      }
     }
   }
 }
