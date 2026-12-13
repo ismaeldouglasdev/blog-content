@@ -1,6 +1,92 @@
 {
   "posts": [
     {
+      "slug": "2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo",
+      "title": "Testes que não acessam o SQLite: guia completo",
+      "title_en": null,
+      "date": "2026-12-13",
+      "category": "curiosidade",
+      "tags": [
+        "testes de software",
+        "SQLite",
+        "depuração",
+        "qualidade de código"
+      ],
+      "excerpt": "Seu teste passou verde, você deu deploy, e o bug que o teste deveria ter pego apareceu em produção. Pior: quando você investiga, descobre que o teste nem chegou perto do",
+      "excerpt_en": null,
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "code",
+        "creator": "fancycrave1",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/code-programming-hacking-html-web-820275/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "test",
+        "source": "Pixabay",
+        "query": "software testing",
+        "review_candidates": []
+      },
+      "description": "Entenda por que testes podem passar sem tocar no SQLite e como verificar conexões, fixtures, mocks e consultas para encontrar o problema.",
+      "keywords": [
+        "testes de software",
+        "SQLite",
+        "depuração",
+        "qualidade de código",
+        "testes que nao acessam sqlite guia completo"
+      ],
+      "target_keyword": "testes que nao acessam sqlite guia completo",
+      "search_intent": "informational",
+      "seo_focus": "intenção de busca no titulo, FAQ no fim, internal links, fontes primarias",
+      "weekly_slot": "evergreen-seo",
+      "source_url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
+      "origin": "trend",
+      "lang": "pt",
+      "translation_slug": "2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo-en"
+    },
+    {
+      "slug": "2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo-en",
+      "title": "Testing Without SQLite: A Complete Guide",
+      "title_en": "Testing Without SQLite: A Complete Guide",
+      "date": "2026-12-13",
+      "category": "curiosidade",
+      "tags": [
+        "testes de software",
+        "SQLite",
+        "depuração",
+        "qualidade de código"
+      ],
+      "excerpt": "Your test passed green, you deployed, and the bug the test was supposed to catch showed up in production. Worse: when you investigate, you find out the test never even got",
+      "excerpt_en": "Your test passed green, you deployed, and the bug the test was supposed to catch showed up in production. Worse: when you investigate, you find out the test never even got",
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "code",
+        "creator": "fancycrave1",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/code-programming-hacking-html-web-820275/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "test",
+        "source": "Pixabay",
+        "query": "software testing",
+        "review_candidates": []
+      },
+      "lang": "en",
+      "translation_of": "2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo"
+    },
+    {
       "slug": "2026-12-08-como-estruturar-testes-automaticos-em-um-projeto-que-cresce",
       "title": "Como estruturar testes automaticos em um projeto que cresce",
       "title_en": null,
