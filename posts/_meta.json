@@ -1,6 +1,89 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens",
+      "title": "Easter eggs em interfaces: por que devs escondem mensagens no codigo",
+      "title_en": null,
+      "date": "2026-12-30",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cultura-pop",
+        "curiosidade"
+      ],
+      "excerpt": "Easter eggs em interfaces: por que devs escondem mensagens no código",
+      "excerpt_en": null,
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "programming",
+        "creator": "Pexels",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/man-computer-screen-desktop-imac-1839500/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "tech",
+        "source": "Pixabay",
+        "query": "programming code",
+        "review_candidates": []
+      },
+      "description": "Easter eggs em interfaces: por que devs escondem mensagens no código",
+      "keywords": [
+        "geek",
+        "cultura-pop",
+        "curiosidade",
+        "easter eggs interfaces por que devs escondem mensagens codigo"
+      ],
+      "target_keyword": "easter eggs interfaces por que devs escondem mensagens codigo",
+      "search_intent": "informational",
+      "seo_focus": "entidade cultural no titulo, contexto em perguntas frequentes, fontes oficiais",
+      "weekly_slot": "geek",
+      "source_url": "",
+      "origin": "plan-fallback",
+      "lang": "pt",
+      "translation_slug": "2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens-en"
+    },
+    {
+      "slug": "2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens-en",
+      "title": "Easter Eggs in Interfaces: Why Developers Hide Messages in Code",
+      "title_en": "Easter Eggs in Interfaces: Why Developers Hide Messages in Code",
+      "date": "2026-12-30",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cultura-pop",
+        "curiosidade"
+      ],
+      "excerpt": "Easter eggs in interfaces: why devs hide messages in code",
+      "excerpt_en": "Easter eggs in interfaces: why devs hide messages in code",
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "programming",
+        "creator": "Pexels",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/man-computer-screen-desktop-imac-1839500/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "tech",
+        "source": "Pixabay",
+        "query": "programming code",
+        "review_candidates": []
+      },
+      "lang": "en",
+      "translation_of": "2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens"
+    },
+    {
       "slug": "2026-12-13-testes-que-nao-acessam-o-sqlite-guia-completo",
       "title": "Testes que não acessam o SQLite: guia completo",
       "title_en": null,
