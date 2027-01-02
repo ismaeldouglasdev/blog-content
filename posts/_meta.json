@@ -1,6 +1,92 @@
 {
   "posts": [
     {
+      "slug": "2027-01-02-maple-mono-8-fonte-open-source-para-desenvolvedores",
+      "title": "Maple Mono 8: fonte open-source para desenvolvedores",
+      "title_en": null,
+      "date": "2027-01-02",
+      "category": "gadget",
+      "tags": [
+        "font",
+        "desenvolvimento",
+        "open-source",
+        "produtividade"
+      ],
+      "excerpt": "Você já passou horas ajustando a configuração do seu editor apenas para perceber que, após um dia inteiro olhando para o código, seus olhos parecem estar pedindo socorro? A",
+      "excerpt_en": null,
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2027-01-02-maple-mono-8-fonte-open-source-para-desenvolvedores.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "code",
+        "creator": "Pexels",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/coding-computer-hacker-hacking-1841550/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "tech",
+        "source": "Pixabay",
+        "query": "software developer",
+        "review_candidates": []
+      },
+      "description": "Maple Mono 8: fonte open-source com peso variado que melhora a legibilidade no código. Conheça suas características e por que é uma boa escolha para d",
+      "keywords": [
+        "font",
+        "desenvolvimento",
+        "open-source",
+        "produtividade",
+        "maple mono fonte open source para desenvolvedores"
+      ],
+      "target_keyword": "maple mono fonte open source para desenvolvedores",
+      "search_intent": "commercial-investigation",
+      "seo_focus": "nome do produto, caso de uso especifico, comparacao com alternativas",
+      "weekly_slot": "gadgets",
+      "source_url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "origin": "trend",
+      "lang": "pt",
+      "translation_slug": "2027-01-02-maple-mono-8-fonte-open-source-para-desenvolvedores-en"
+    },
+    {
+      "slug": "2027-01-02-maple-mono-8-fonte-open-source-para-desenvolvedores-en",
+      "title": "Maple Mono 8: An Open-Source Font for Developers",
+      "title_en": "Maple Mono 8: An Open-Source Font for Developers",
+      "date": "2027-01-02",
+      "category": "gadget",
+      "tags": [
+        "font",
+        "desenvolvimento",
+        "open-source",
+        "produtividade"
+      ],
+      "excerpt": "Have you ever spent hours tweaking your editors configuration only to realize that, after a full day of staring at code, your eyes seem to be begging for mercy? The choice of",
+      "excerpt_en": "Have you ever spent hours tweaking your editors configuration only to realize that, after a full day of staring at code, your eyes seem to be begging for mercy? The choice of",
+      "cover": "https://raw.githubusercontent.com/ismaeldouglasdev/blog-content/main/posts/covers/2027-01-02-maple-mono-8-fonte-open-source-para-desenvolvedores.jpg",
+      "cover_credit": {
+        "license": "Pixabay Content License",
+        "license_version": null,
+        "title": "code",
+        "creator": "Pexels",
+        "source": "Pixabay",
+        "source_url": "https://pixabay.com/photos/coding-computer-hacker-hacking-1841550/",
+        "license_url": "https://pixabay.com/service/license-summary/"
+      },
+      "cover_meta": {
+        "strategy": "photo",
+        "review_status": "approved",
+        "relevance_score": 1.0,
+        "motif": "tech",
+        "source": "Pixabay",
+        "query": "software developer",
+        "review_candidates": []
+      },
+      "lang": "en",
+      "translation_of": "2027-01-02-maple-mono-8-fonte-open-source-para-desenvolvedores"
+    },
+    {
       "slug": "2026-12-30-easter-eggs-em-interfaces-por-que-devs-escondem-mensagens",
       "title": "Easter eggs em interfaces: por que devs escondem mensagens no codigo",
       "title_en": null,
